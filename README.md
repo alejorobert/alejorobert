@@ -1,4 +1,4 @@
-<img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/5a2357f5-467e-430f-8d54-56aa9339b26f" />## Hi there 👋
+Hi there 👋
 
 <!--
 **alejorobert/alejorobert** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
