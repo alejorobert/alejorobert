@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 - 💬 Mi name is alejorobert
 - 📫 How to reach me @alejo_robert
 - 🎓 I am a System Enginner
-- 👨‍🎓 I am specilize in Software Enginner
+- 👨‍🎓 I am a Software Enginner Specialist
 - 📜 I am Master of Information Sciences
 - 🏛️ I am agraduated of the District University
 - 🏠 I am from Villavicencio (Meta)
